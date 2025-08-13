@@ -6,9 +6,11 @@ Proyecto simple de gestión de tareas (Task Manager) construido con Go, Fiber y 
 
 ## Tecnologías usadas
 
-- [Go](https://golang.org/)
-- [Fiber](https://gofiber.io/)
-- [PostgreSQL](https://www.postgresql.org/)
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" width="50" height="50" />
+  <img src="https://raw.githubusercontent.com/gofiber/website/main/public/fiber-logo.svg" alt="Fiber" width="50" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="50" height="50" />
+</p>
 
 ---
 
